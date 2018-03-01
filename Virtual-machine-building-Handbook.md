@@ -4,10 +4,14 @@
 ## 实现搭建版本
 
 * 操作系统：Ubuntu 14.04
-* 其它版本还未经测试
+* 其它版本还未经测试,无法保证
 
+## 搭建虚拟机具体流程
 
-## Conda与anaconda的区别
+## 1. 安装miniconda2
+
+1. 打开Terminal, 并输入: `wget https://repo.continuum.io/miniconda/Miniconda2-latest-Linux-x86_64.sh`
+2. 下载完成后， 输入：`bash Miniconda2-latest-Linux-x86_64.sh` 
 
 **CONDA**
 * conda是一个执行命令的工具，它的作用是包管理与环境管理;
