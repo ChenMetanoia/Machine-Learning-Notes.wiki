@@ -8,7 +8,7 @@
 
 ## 搭建虚拟机具体流程
 
-> **1. 安装miniconda2
+> **1. 安装miniconda2**
 
 1. 打开Terminal, 并输入: `wget https://repo.continuum.io/miniconda/Miniconda2-latest-Linux-x86_64.sh`
 2. 下载完成后， 输入：`bash Miniconda2-latest-Linux-x86_64.sh` 
