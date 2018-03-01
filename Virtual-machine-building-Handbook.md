@@ -1,3 +1,5 @@
+目前环境变量出现冲突，需要进行暂时删除/usr/bin 路径来确保安装顺利
+
 ## 本文目的：
 由于在实现机器学习过程中时常需要调用服务器来进行网络训练，但是为了保证服务器的稳定运行，每位用户并没有权限去修改root配置，故学习如何在自己账户下搭建虚拟机来满足不同网络训练的要求.
 
@@ -8,10 +10,20 @@
 
 ## 搭建虚拟机具体流程
 
-> **1. 安装miniconda2**
+> **安装miniconda2**
 
-1. 打开Terminal, 并输入: `wget https://repo.continuum.io/miniconda/Miniconda2-latest-Linux-x86_64.sh`
-2. 下载完成后， 输入：`bash Miniconda2-latest-Linux-x86_64.sh` 
+Miniconda2
+
+`1. #查看系统构架：`
+`2. uname -a`
+`3. if自己的操作系统是否是x86构架64位系统, 进行以下操作`
+`4. wget https://repo.continuum.io/miniconda/Miniconda2-latest-Linux-x86_64.sh`
+`5. bash Miniconda2-latest-Linux-x86_64.sh`
+
+`6. else`
+`7. wget https://repo.continuum.io/miniconda/Miniconda2-latest-Linux-x86_32.sh`
+`8. bash Miniconda2-latest-Linux-x86_32.sh`
+
 
 **CONDA**
 * conda是一个执行命令的工具，它的作用是包管理与环境管理;
