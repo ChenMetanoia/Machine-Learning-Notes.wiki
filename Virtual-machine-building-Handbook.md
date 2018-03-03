@@ -14,15 +14,13 @@
 
 Miniconda2
 
-`1. #查看系统构架：`
-`2. uname -a`
-`3. if自己的操作系统是否是x86构架64位系统, 进行以下操作`
-`4. wget https://repo.continuum.io/miniconda/Miniconda2-latest-Linux-x86_64.sh`
-`5. bash Miniconda2-latest-Linux-x86_64.sh`
+1. `uname -a`查看系统构架 
+2. if自己的操作系统是否是x86构架64位系统, 进行以下操作
+3. `wget https://repo.continuum.io/miniconda/Miniconda2-latest-Linux-x86_64.sh`
+4. `bash Miniconda2-latest-Linux-x86_64.sh`
 
-`6. else`
-`7. wget https://repo.continuum.io/miniconda/Miniconda2-latest-Linux-x86_32.sh`
-`8. bash Miniconda2-latest-Linux-x86_32.sh`
+5. else `wget https://repo.continuum.io/miniconda/Miniconda2-latest-Linux-x86_32.sh`
+6. `bash Miniconda2-latest-Linux-x86_32.sh`
 
 
 **CONDA**
